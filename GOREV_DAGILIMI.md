@@ -1,8 +1,5 @@
 # Görev Dağılımı
 
-> \*\*Doldurulması gerekenler:\*\* `\[Ad Soyad]`, `\[Öğrenci No]`, `\[GitHub kullanıcı adı]` alanları. Her üye kendi bilgisini kendi hesabıyla commit ederek girmelidir.
-> \*\*5 kişilik gruplar:\*\* Beşinci üye, grubun seçtiği modülde ana sorumlu öğrenciyle birlikte çalışır. Aşağıdaki "Ortak çalışma" sütununa hangi fonksiyonları kimin yazdığı açıkça bölünerek yazılmalıdır.
-
 ## 1\. Üyeler ve Ana Sorumluluklar
 
 |Üye|Ad Soyad|Öğrenci No|GitHub|Ana sorumluluk|
